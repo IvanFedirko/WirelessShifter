@@ -1,0 +1,5 @@
+board:
+  name: bikeshifter_nrf52840_sdk_2_7_0
+  vendor: VendorName
+  socs:
+    - name: nrf52840
